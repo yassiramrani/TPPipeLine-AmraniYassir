@@ -36,3 +36,15 @@ Jenkins 2.528.2, Maven 3.9.11 et JDK 21, avec compilation ciblant Java 17. Les b
 ![Tests, sortie du JAR et résultat du pipeline](captures/pipeline-result.webp)
 
 Voir [le compte rendu](RAPPORT.md).
+
+## TP Intégration Slack
+
+Branche du TP : **SlackPipeLine-AmraniYassir**. La procédure et les résultats sont dans le [rapport Slack](RAPPORT_SLACK.md). Les anciennes captures qui précèdent cette section correspondent au pipeline Maven de base, pas à la réception d’une notification Slack.
+
+### Exécution vérifiée
+
+Le build Jenkins **#1** a réussi et sa notification est arrivée dans le canal Slack privé **#jenkins-tp**.
+
+![Console du build Jenkins #1](captures/slack-jenkins-build-01.png)
+
+![Notification reçue dans Slack](captures/slack-jenkins-message-01.jpg)
